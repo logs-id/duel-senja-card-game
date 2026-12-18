@@ -413,7 +413,7 @@ function renderOverlays() {
   if (G.screen === 'title') {
     title.classList.add('show'); end.classList.remove('show');
     title.innerHTML = `<div class="sheet">
-      <div class="bigTitle">🃏 DUEL SENJA</div>
+      <div class="bigTitle"><span class="emo">🌅</span> DUEL SENJA</div>
       <div class="subtitle">Duel kartu melawan Penjaga Senja — mainkan makhluk &amp; mantra, rebut cahaya terakhir sebelum malam menang.</div>
       <div class="features">
         <div class="feat"><b>🃏 25 Kartu Unik</b>Makhluk 6 elemen (Api, Air, Tanah, Petir, Bayang, Cahaya) + mantra: panah api, badai, meteor, penyembuh, perisai.</div>
